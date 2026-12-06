@@ -1,0 +1,82 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, sans-serif; background: #fff; color: #111; }
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 10;
+}
+header h2 { letter-spacing: 3px; }
+header h2 span { font-weight: 300; }
+nav { display: flex; align-items: center; gap: 20px; }
+nav a { text-decoration: none; color: #111; }
+
+button, .shop-btn {
+  background: #111;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+button:disabled { background: #999; cursor: not-allowed; }
+
+.hero { background: #111; color: white; padding: 110px 10%; min-height: 440px; }
+.hero h1 { font-size: 65px; margin: 20px 0; }
+.hero h1 span { color: #aaa; }
+.hero p { margin-bottom: 20px; }
+.hero p:first-child { letter-spacing: 3px; font-size: 13px; color: #aaa; }
+
+#phones { padding: 70px 8%; text-align: center; }
+.subtitle { color: #777; margin: 15px 0 35px; }
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+.product { border: 1px solid #ddd; padding: 25px; border-radius: 8px; }
+.product:hover { box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.product h3 { margin: 15px 0; }
+.product button { margin-top: 10px; width: 100%; }
+.price { font-weight: bold; font-size: 19px; margin: 15px; }
+
+.cart { background: #f4f4f4; padding: 50px 8%; }
+.cart button { margin-top: 20px; }
+#cart-items p { padding: 12px 0; }
+#cart-items p button { margin: 0 0 0 6px; padding: 4px 12px; }
+
+.form { display: flex; flex-direction: column; gap: 14px; max-width: 420px; margin-top: 20px; }
+.form label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.form.inline { flex-direction: row; flex-wrap: wrap; max-width: none; }
+input, select { padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 15px; background: #fff; }
+.error { color: #b00020; margin-top: 12px; }
+.bank { background: #fff; border: 1px solid #ddd; padding: 18px; margin: 18px 0; border-radius: 8px; }
+.bank p { padding: 4px 0; }
+
+footer { background: #111; color: white; text-align: center; padding: 40px; }
+footer a { color: white; display: inline-block; margin: 15px; }
+
+/* Admin */
+.admin-box { padding: 40px 8%; }
+.tabs { display: flex; gap: 10px; margin-bottom: 25px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 14px; }
+th, td { border-bottom: 1px solid #ddd; padding: 10px; text-align: left; vertical-align: top; }
+td input { width: 110px; }
+td button { padding: 6px 12px; margin-right: 6px; }
+#msg { margin-top: 15px; color: #0a6; }
+
+@media (max-width: 700px) {
+  header { flex-direction: column; gap: 20px; }
+  nav { flex-wrap: wrap; justify-content: center; }
+  .hero h1 { font-size: 43px; }
+}

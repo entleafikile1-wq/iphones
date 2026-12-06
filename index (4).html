@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brand-new iPhones from Siyanda iPhones. Order online and pay by EFT.">
+  <title>Siyanda iPhones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h2>SIYANDA <span>IPHONES</span></h2>
+  <nav>
+    <a href="#phones">Shop</a>
+    <button onclick="showCart()">Bag (<span id="count">0</span>)</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <p>PREMIUM APPLE DEVICES</p>
+  <h1>Discover Your<br><span>Next iPhone.</span></h1>
+  <p>Brand-new iPhones. Premium shopping experience.</p>
+  <a href="#phones" class="shop-btn">SHOP NOW</a>
+</section>
+
+<section id="phones">
+  <h2>OUR COLLECTION</h2>
+  <p class="subtitle">Find the iPhone that's right for you.</p>
+  <div id="products" class="products">Loading...</div>
+</section>
+
+<section id="cart" class="cart">
+  <h2>Your Shopping Bag</h2>
+  <div id="cart-items">Your bag is empty.</div>
+  <h3 id="total">Total: R0</h3>
+
+  <div id="details" class="form">
+    <label>Full name <input id="cust-name" type="text" maxlength="100" autocomplete="name"></label>
+    <label>Phone / WhatsApp number <input id="cust-phone" type="tel" maxlength="20" autocomplete="tel"></label>
+    <button id="order-btn" onclick="placeOrder()">PLACE ORDER</button>
+  </div>
+  <p id="order-error" class="error"></p>
+</section>
+
+<section id="payment" class="cart" style="display:none">
+  <h2>Pay by EFT</h2>
+  <p>Your order reference: <strong id="pay-ref"></strong></p>
+  <p>Amount to pay: <strong id="pay-total"></strong></p>
+  <div class="bank">
+    <p><strong>Bank:</strong> Capitec</p>
+    <p><strong>Account name:</strong> Mr Ngqengqa</p>
+    <p><strong>Account number:</strong> 1610596291</p>
+    <p><strong>Payment reference:</strong> <span id="pay-ref2"></span></p>
+  </div>
+  <p>After paying, upload your proof of payment (JPG, PNG or PDF, max 5 MB).</p>
+  <div class="form">
+    <input id="proof-file" type="file" accept="image/jpeg,image/png,application/pdf">
+    <button id="proof-btn" onclick="uploadProof()">UPLOAD PROOF OF PAYMENT</button>
+  </div>
+  <p id="proof-error" class="error"></p>
+</section>
+
+<section id="done" class="cart" style="display:none">
+  <h2>Thank you!</h2>
+  <p>Order <strong id="done-ref"></strong> has been received.</p>
+  <p>We'll verify your payment and contact you on WhatsApp shortly. Your phone is released once the payment reflects in our account.</p>
+  <p><a id="done-wa" href="#" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
+</section>
+
+<footer>
+  <h2>SIYANDA IPHONES</h2>
+  <p><a href="https://wa.me/27735416297">WhatsApp: 073 541 6297</a></p>
+  <p>Independent iPhone reseller.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

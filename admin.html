@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Siyanda iPhones - Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h2>SIYANDA IPHONES <span>ADMIN</span></h2>
+  <nav>
+    <a href="index.html">View Website</a>
+    <button id="logout" onclick="logout()" style="display:none">Log out</button>
+  </nav>
+</header>
+
+<section id="login" class="admin-box">
+  <h1>Admin login</h1>
+  <div class="form">
+    <label>Email <input id="email" type="email" autocomplete="username"></label>
+    <label>Password <input id="password" type="password" autocomplete="current-password"></label>
+    <button onclick="login()">LOG IN</button>
+  </div>
+  <p id="login-error" class="error"></p>
+</section>
+
+<section id="dash" class="admin-box" style="display:none">
+  <div class="tabs">
+    <button onclick="tab('orders')">Orders</button>
+    <button onclick="tab('products')">Prices &amp; stock</button>
+  </div>
+
+  <div id="orders-tab">
+    <h2>Orders</h2>
+    <div class="scroll"><table id="orders-table"></table></div>
+  </div>
+
+  <div id="products-tab" style="display:none">
+    <h2>Prices &amp; stock</h2>
+    <div class="scroll"><table id="products-table"></table></div>
+    <h3>Add a phone</h3>
+    <div class="form inline">
+      <input id="new-name" placeholder="e.g. iPhone 16" >
+      <input id="new-storage" placeholder="e.g. 128GB">
+      <button onclick="addProduct()">ADD</button>
+    </div>
+  </div>
+  <p id="msg"></p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
